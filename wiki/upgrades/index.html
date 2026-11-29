@@ -9244,6 +9244,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../antennaModule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Antenna Module
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../antiRadPill/" class="md-nav__link">
         
   
@@ -9924,6 +9952,34 @@
     
   
     Carbon Fibre
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cargoRack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cargo Rack
   
 
     
@@ -14340,6 +14396,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../relayDish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relay Dish Element
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../schematicReliefShelter/" class="md-nav__link">
         
   
@@ -18294,6 +18378,34 @@
     
   
     Long Stationary Planter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../medicalStation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Medical Station
   
 
     
@@ -26692,19 +26804,19 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Fuel I</strong> — Bigger tanks keep the thrust going longer.</td>
-<td>fuelSeconds → 2.5</td>
-<td>6× <a href="../ironIngot/">Iron Ingot</a>, 4× <a href="../copperWire/">Copper Wire</a></td>
+<td><strong>Energy Consumption I</strong> — A metered valve: a longer tank, and less of the suit's charge for the same climb.</td>
+<td>fuelSeconds → 2.5; energyPerSecond → 1.6</td>
+<td>4× <a href="../steelPlate/">Steel Plate</a>, 4× <a href="../insulatedWire/">Insulated Wire</a></td>
 </tr>
 <tr>
-<td><strong>Fuel II</strong> — Steel tanks take a higher pressure.</td>
-<td>fuelSeconds → 4</td>
-<td>2× <a href="../steelPlate/">Steel Plate</a>, 6× <a href="../copperWire/">Copper Wire</a></td>
+<td><strong>Energy Consumption II</strong> — Titanium tanks at a higher pressure, and a coil that recovers what the valve wastes.</td>
+<td>fuelSeconds → 4; energyPerSecond → 1.1</td>
+<td>2× <a href="../titaniumIngot/">Titanium Ingot</a>, 2× <a href="../coil/">Coil</a></td>
 </tr>
 <tr>
-<td><strong>Fuel III</strong> — A chip meters the burn to the last drop.</td>
-<td>fuelSeconds → 6</td>
-<td>2× <a href="../titaniumIngot/">Titanium Ingot</a>, 2× <a href="../insulatedWire/">Insulated Wire</a>, 1× <a href="../microchip/">Microchip</a></td>
+<td><strong>Energy Consumption III</strong> — A chip meters the burn to the last drop, through a Corvane nozzle that wastes none of it.</td>
+<td>fuelSeconds → 6; energyPerSecond → 0.7</td>
+<td>4× <a href="../titaniumIngot/">Titanium Ingot</a>, 2× <a href="../microchip/">Microchip</a>, 1× <a href="../thrusterNozzle/">Thruster Nozzle</a></td>
 </tr>
 <tr>
 <td><strong>Speed I</strong> — Wider nozzles: a faster climb and flight, on the same fuel.</td>
@@ -26720,6 +26832,11 @@
 <td><strong>Speed III</strong> — Two Corvane thruster nozzles and a chip to balance them.</td>
 <td>thrust → 1.6</td>
 <td>4× <a href="../titaniumIngot/">Titanium Ingot</a>, 2× <a href="../thrusterNozzle/">Thruster Nozzle</a>, 1× <a href="../microchip/">Microchip</a></td>
+</tr>
+<tr>
+<td><strong>Afterburner</strong> — Shift while the jets burn opens the tank straight into them: a hard push sideways, for as long as the tank holds out. It refills on the ground.</td>
+<td>ability: afterburner</td>
+<td>4× <a href="../coil/">Coil</a>, 4× <a href="../carbonFibre/">Carbon Fibre</a>, 1× <a href="../thrusterNozzle/">Thruster Nozzle</a></td>
 </tr>
 </tbody>
 </table>
@@ -26863,6 +26980,11 @@
 <td>4× <a href="../insulatedWire/">Insulated Wire</a>, 2× <a href="../carbonFibre/">Carbon Fibre</a></td>
 </tr>
 <tr>
+<td><strong>Cold Insulation III</strong> — A powered layer over the wires, drawing on the suit itself: an asteroid's cold takes minutes to reach you instead of seconds.</td>
+<td>coldTaken → 0.15</td>
+<td>4× <a href="../superalloyIngot/">Superalloy Ingot</a>, 6× <a href="../coil/">Coil</a>, 2× <a href="../microchip/">Microchip</a></td>
+</tr>
+<tr>
 <td><strong>Sealing</strong> — Rubber seals at every joint: no gas gets in, and the air inside lasts.</td>
 <td>ability: sealed</td>
 <td>6× <a href="../rubber/">Rubber</a>, 2× <a href="../zincIngot/">Zinc Ingot</a></td>
@@ -26886,6 +27008,11 @@
 <td><strong>Armour II</strong> — Carbon plates that spread a blow over the whole body.</td>
 <td>impactTaken → 0.5</td>
 <td>4× <a href="../carbonFibre/">Carbon Fibre</a>, 4× <a href="../steelPlate/">Steel Plate</a></td>
+</tr>
+<tr>
+<td><strong>Armour III</strong> — A superalloy frame on dampers: it takes the shaft's whole drop and leaves barely a bruise.</td>
+<td>impactTaken → 0.15</td>
+<td>6× <a href="../superalloyIngot/">Superalloy Ingot</a>, 8× <a href="../carbonFibre/">Carbon Fibre</a>, 2× <a href="../microchip/">Microchip</a></td>
 </tr>
 <tr>
 <td><strong>Acid Lining I</strong> — Glass fibre woven into the outer skin - the one thing acid will not eat. A splash runs off before it finds the cloth.</td>

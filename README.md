@@ -72,7 +72,7 @@ beside the zip holds its SHA-256.
 
 **[Open the SandboxIt Wiki](https://bice4.github.io/psandboxit/wiki/)** - every material, item, station, recipe and
 machine in the game, with the game's own pictures: how things are made and what they are for. It is the wiki of
-**version 0.4.0**, the latest release - what is still in development is not on it.
+**version 0.4.0.1**, the latest release - what is still in development is not on it.
 
 **[Вікі SandboxIt українською](https://bice4.github.io/psandboxit/wiki/uk/)** - the same wiki in Ukrainian, with the
 game's windows shown in Ukrainian.
@@ -82,4 +82,4 @@ game's windows shown in Ukrainian.
 This repository holds the published wiki and the game's builds, not its source. It is generated from the game's private repository by
 `tools/wiki/publish.py` - **do not edit it here**: every publish replaces it whole.
 
-Last published from release `v0.4.0` (commit `09ed4fa29`) on 2026-11-25.
+Last published from release `v0.4.0.1` (commit `6210cc217`) on 2026-11-29.
